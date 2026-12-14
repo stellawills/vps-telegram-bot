@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vps-telegram-bot"
+version = "1.0.0"
+description = "Async Telegram bot for managing VPS infrastructure across Linode, DigitalOcean, Hetzner Cloud, and Vultr"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "stellawills" }]
+requires-python = ">=3.12"
+dependencies = [
+  "aiogram>=3.13,<4",
+  "aiohttp>=3.10,<4",
+  "aiosqlite>=0.20,<1",
+  "pydantic>=2.9,<3",
+  "pydantic-settings>=2.5,<3",
+  "structlog>=24.4,<26",
+]
+
+[project.urls]
+Homepage = "https://github.com/stellawills/vps-telegram-bot"
+Repository = "https://github.com/stellawills/vps-telegram-bot"
+Issues = "https://github.com/stellawills/vps-telegram-bot/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.24", "ruff>=0.7"]
+
+[tool.setuptools.packages.find]
+include = ["bot*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

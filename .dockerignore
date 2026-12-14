@@ -1,0 +1,15 @@
+.git
+.gitignore
+.dockerignore
+.env
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+.ruff_cache
+tests
+database/*.sqlite3*
+*.log
