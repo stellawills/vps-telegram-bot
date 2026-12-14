@@ -11,5 +11,6 @@ __pycache__
 .pytest_cache
 .ruff_cache
 tests
+docs
 database/*.sqlite3*
 *.log

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/banner.jpg" alt="VPS Telegram Bot — Multi-Cloud Infrastructure Cockpit" width="100%" />
+
 # ☁️ VPS Telegram Bot
 
 **Manage your multi-cloud VPS infrastructure directly from Telegram — Linode, DigitalOcean, Hetzner Cloud, and Vultr in one fast, privacy-first cockpit.**
@@ -10,6 +12,7 @@
 [![Docker Ready](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)](Dockerfile)
 [![License: MIT](https://img.shields.io/badge/license-MIT-22C55E.svg)](LICENSE)
 
+[Preview](#-interface-preview) •
 [Features](#-features) •
 [Supported Providers](#-supported-cloud-providers) •
 [Architecture](#-architecture) •
@@ -18,6 +21,16 @@
 [Security](#-security--privacy-model) •
 [Contributing](#-contributing)
 
+</div>
+
+---
+
+## 📱 Interface Preview
+
+<div align="center">
+  <img src="docs/images/preview.jpg" alt="VPS Telegram Bot Interface Preview — Main Menu, Live Metrics, and VPS Provisioning" width="100%" />
+  <br />
+  <sub><em>Main Menu with 1-tap cloud switching • Live Server Metrics &amp; Controls • Background VPS Boot Notifications (synthetic demo data)</em></sub>
 </div>
 
 ---
