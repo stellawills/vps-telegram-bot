@@ -28,9 +28,13 @@
 ## 📱 Interface Preview
 
 <div align="center">
-  <img src="docs/images/preview.jpg" alt="VPS Telegram Bot Interface Preview — Main Menu, Live Metrics, and VPS Provisioning" width="100%" />
+  <img src="docs/images/preview-core.png" alt="Main Menu, My Servers with Cost Estimator & Filters, and Server Details" width="100%" />
   <br />
-  <sub><em>Main Menu with 1-tap cloud switching • Live Server Metrics &amp; Controls • Background VPS Boot Notifications (synthetic demo data)</em></sub>
+  <sub><em>Main Menu with 1-tap cloud switcher • My Servers with live monthly cost &amp; search/filters • Full Server Controls</em></sub>
+  <br /><br />
+  <img src="docs/images/preview-ops.png" alt="Live Server Metrics, Firewall Inspector, and 4-Cloud RAM-only Settings" width="100%" />
+  <br />
+  <sub><em>Live CPU/IO/Network Telemetry • Firewall Rules &amp; Server Attachment • 4-Cloud RAM-Only API Key Settings (demo data)</em></sub>
 </div>
 
 ---
